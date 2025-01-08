@@ -1,7 +1,7 @@
 # Useful Pages
 [黑森林法则](https://github.com/slowmist/Blockchain-dark-forest-selfguard-handbook)
 
-#Improve your experience
+# Improve your experience
 General Advice: Steer clear of low volume coins, as they often lack [#liquidity](https://x.com/hashtag/liquidity?src=hashtag_click) and are susceptible to price manipulation. Determine a threshold that you consider acceptable based on your personal criteria.
 
 Always Question the Why: When observing significant [#altcoin](https://x.com/hashtag/altcoin?src=hashtag_click) purchases within a short timeframe, ask yourself the reason behind it. Could it be insider information, an upcoming release or event, or potential partnerships? Remain vigilant and avoid falling into pump and dump schemes.
