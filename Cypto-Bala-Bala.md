@@ -1,3 +1,9 @@
+#Common sense
+* Federal Reserve lower interest rates -> new bonds issued with lower yields -> old bonds more valuable -> old bonds prices rise, yields fall -> prefer risk assets
+
+* Fedral Reserve increase interest rates -> new bonds issued with high yields -> old bonds less attractive -> old bonds prics fall, yields rise -> prefer safe-haven assets
+
+
 # Useful Pages
 [黑森林法则](https://github.com/slowmist/Blockchain-dark-forest-selfguard-handbook)
 
